@@ -18,6 +18,10 @@ the system.
 
 It is named Santa because it keeps track of binaries that are naughty or nice.
 
+# Installation
+
+The program can be downloaded and run directly from the prebuilt binary here: [santa](build/santa).
+
 # Docs
 
 The Santa docs are stored in the
