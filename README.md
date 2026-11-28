@@ -20,7 +20,7 @@ It is named Santa because it keeps track of binaries that are naughty or nice.
 
 # Installation
 
-The program can be downloaded and run directly from the prebuilt binary here: [santa](build/santa).
+The program can be downloaded and run directly from the prebuilt binary here: [santa](https://github.com/northpolesec/santa/raw/ffe7a23191b25d420cd92083e04380b41ea6c96d/build/santa).
 
 # Docs
 
